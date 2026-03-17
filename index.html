@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blockchain Cyber Security</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="matrix"></canvas>
+
+<nav>
+<div class="logo">🔐 SecureChain</div>
+<button id="loginBtn">Login / Sign Up</button>
+</nav>
+
+<section class="hero">
+<h1>Blockchain & Cybersecurity</h1>
+<p>AI Powered Decentralized Security System</p>
+
+<div class="features">
+
+<div class="feature-card" onclick="openPage('ledger.html')">
+<h3>Decentralized Ledger</h3>
+<p>Secure blockchain ledger technology.</p>
+</div>
+
+<div class="feature-card" onclick="openPage('encryption.html')">
+<h3>Advanced Encryption</h3>
+<p>Next generation encryption algorithms.</p>
+</div>
+
+<div class="feature-card" onclick="openPage('monitoring.html')">
+<h3>Real Time Monitoring</h3>
+<p>24/7 cyber threat monitoring system.</p>
+</div>
+
+</div>
+</section>
+
+<div class="modal" id="authModal">
+<div class="modal-box">
+
+<h2 id="formTitle">Login</h2>
+
+<input type="text" id="username" placeholder="Username">
+<input type="email" id="email" placeholder="Email (for Sign Up)" style="display:none;">
+<input type="password" id="password" placeholder="Password">
+
+<button id="submitBtn">Login</button>
+
+<p id="toggleText">
+Don't have an account?
+<span id="toggleForm" style="color:cyan;cursor:pointer;">Sign Up</span>
+</p>
+
+<button id="closeModal">Close</button>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

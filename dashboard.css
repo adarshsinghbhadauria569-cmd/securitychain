@@ -1,0 +1,53 @@
+
+body{
+background:black;
+color:white;
+font-family:Arial;
+margin:0;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:#111;
+border-bottom:1px solid #00ff9f;
+}
+
+nav button{
+padding:10px 20px;
+background:#00ff9f;
+border:none;
+cursor:pointer;
+}
+
+.dashboard{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:60px;
+flex-wrap:wrap;
+}
+
+.card{
+background:#111;
+border:1px solid #00ff9f;
+padding:30px;
+width:220px;
+text-align:center;
+border-radius:10px;
+}
+
+.card h3{
+color:#00ff9f;
+}
+
+.card p{
+font-size:28px;
+font-weight:bold;
+}
+
+.status{
+color:#00ff9f;
+}
